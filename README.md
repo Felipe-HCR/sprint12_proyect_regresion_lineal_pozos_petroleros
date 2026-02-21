@@ -1,0 +1,2 @@
+# sprint12_proyect_regresion_lineal_pozos_petroleros
+Repositorio para mi proyecto del Sprint 12, donde creé un modelo de regresión lineal con la librería ScikitLearn para la empresa OilyGiant, buscando elegir los mejores 200 pozos de la región que otorgue mayores ganancias, utilizando técnicas como Bootstrapping y métricas de negocio como beneficio total y margen de pérdidas para elegir dicha región
